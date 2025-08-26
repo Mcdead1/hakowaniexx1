@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Ooops, Twoje pliki zostały zaszyfrowane!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="window">
+    <h1>Ooops, Twoje pliki zostały zaszyfrowane!</h1>
+    
+    <div class="panel">
+      <h3>Co się stało z moim komputerem?</h3>
+      <p>Twoje ważne pliki zostały zaszyfrowane. Dokumenty, zdjęcia, muzyka i inne dane
+      nie są już dostępne. Jeśli chcesz je odzyskać, musisz postępować zgodnie z instrukcją poniżej.</p>
+    </div>
+    
+    <div class="panel">
+      <h3>Czy mogę odzyskać swoje pliki?</h3>
+      <p>Tak, istnieje możliwość odzyskania plików – ale tylko, jeśli wykonasz odpowiednie kroki w wyznaczonym czasie.</p>
+    </div>
+    
+    <div class="panel">
+      <h3>Jak zapłacić?</h3>
+      <p>Płatność przyjmowana jest w Bitcoin. Wpisz adres poniżej i dokonaj przelewu.</p>
+      <div class="btc">Adres BTC: <br><code>asd0--13.a12345-LOL</code></div>
+    </div>
+    
+    <div class="highlight" id="timer">
+      Pozostały czas: 00:59:59
+    </div>
+    
+    <div class="buttons">
+      <button onclick="checkPayment()">Sprawdź płatność</button>
+      <button onclick="decrypt()">Odszyfruj</button>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
